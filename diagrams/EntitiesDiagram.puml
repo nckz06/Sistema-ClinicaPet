@@ -1,0 +1,14 @@
+@startuml
+
+class Tutor {
+    - Long id
+    - String nome
+    - String cpf
+    - String email
+    - String telefone
+    - String password
+    - String endereco
+}
+
+@enduml
+ 
