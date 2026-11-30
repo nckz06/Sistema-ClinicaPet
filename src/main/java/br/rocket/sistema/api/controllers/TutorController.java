@@ -1,0 +1,118 @@
+package br.rocket.sistema.api.controllers;
+
+import br.rocket.sistema.domain.models.Tutor;
+import br.rocket.sistema.domain.repositories.TutorRepository;
+import br.rocket.sistema.domain.services.TutorService;
+import jakarta.validation.Valid;
+import java.util.List;
+import java.util.Optional;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseStatus;
+import org.springframework.web.bind.annotation.RestController;
+
+/**
+ * Controlador REST responsável por expor os endpoints de gerenciamento de clientes.
+ *
+ * <p>Disponibiliza operações HTTP sob a rota base {@code /api/tutor} para criação,
+ * consulta e exclusão de clientes no formato JSON. Requer usuário autenticado.</p>
+ * 
+ * @author nckz06_
+ * @since 1.0
+ * @see Tutor
+ * @see TutorService
+ */
+
+@CrossOrigin
+@RestController
+@RequestMapping("/api/tutor")
+public class TutorController {
+    
+    public record FiltroTutor (
+        String nome, String cpf, String email,
+        String telefone
+    ) {}
+    
+    @Autowired
+    private TutorRepository repository;
+    
+    @Autowired
+    private TutorService service;
+    
+    @GetMapping
+    public ResponseEntity<List<Tutor>> listarTodosTutores(
+            @RequestBody(required = false) FiltroTutor filtro) {
+        
+        if (filtro == null) {
+            filtro = new FiltroTutor(null, null, null, null);
+        }
+        
+        List<Tutor> result = service.buscarTutor(filtro);
+        
+        if (result.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+        
+        return ResponseEntity.ok(result);
+    
+    }
+    
+    @GetMapping("/id/{id}")
+    public ResponseEntity<Tutor> listarTutorPorId(@PathVariable Long id) {
+        
+        Optional<Tutor> result = repository.findById(id);
+        
+        if (result.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+        
+        return ResponseEntity.ok(result.get());
+        
+    }
+    
+    @PostMapping
+    @ResponseStatus(HttpStatus.CREATED)
+    public Tutor adicionarTutor(@Valid @RequestBody Tutor tutor) {
+        
+        return repository.save(tutor);
+        
+    }
+    
+    @PutMapping("/id/{id}")
+    public ResponseEntity<Tutor> atualizarTutor(
+            @PathVariable Long id,
+            @Valid @RequestBody Tutor tutor
+    ) {
+     
+        if (!repository.existsById(id)) {
+            return ResponseEntity.notFound().build();
+        }
+        
+        tutor.setId(id);
+        tutor = repository.save(tutor);
+        return ResponseEntity.ok(tutor);
+        
+    }
+    
+    @DeleteMapping("/id/{id}")
+    public ResponseEntity<Void> excluirTutor(@PathVariable Long id) {
+        
+        if (!repository.existsById(id)) {
+            return ResponseEntity.notFound().build();
+        }
+        
+        repository.deleteById(id);
+        return ResponseEntity.noContent().build();
+        
+    }
+    
+}
