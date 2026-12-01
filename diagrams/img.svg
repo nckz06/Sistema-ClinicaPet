@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" data-diagram-type="CLASS" height="451px" preserveAspectRatio="none" style="width:478px;height:451px;background:#FFFFFF;" version="1.1" viewBox="0 0 478 451" width="478px" zoomAndPan="magnify">
+    <defs/>
+    <g>
+        <!--class SexoEnum-->
+        <g class="entity" data-entity="SexoEnum" data-source-line="2" data-uid="ent0002" id="entity_SexoEnum">
+            <rect fill="#F1F1F1" height="65.6094" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="120.1172" x="7" y="68.5"/>
+            <ellipse cx="30.8356" cy="84.5" fill="#EB937F" rx="11" ry="11" style="stroke:#181818;stroke-width:1;"/>
+            <path d="M29.695,85.2969 L29.695,87.7969 L34.0231,87.7969 L34.0231,86.875 Q34.0231,86.2656 34.2575,86 Q34.5075,85.7344 34.8825,85.7344 Q35.2575,85.7344 35.4919,86 Q35.7263,86.2656 35.7263,86.875 L35.7263,89.5 L27.7263,89.5 Q27.1013,89.5 26.8356,89.2656 Q26.5856,89.0313 26.5856,88.6406 Q26.5856,88.2656 26.8513,88.0313 Q27.1169,87.7969 27.7263,87.7969 L27.9919,87.7969 L27.9919,81.1406 L27.7263,81.1406 Q27.1013,81.1406 26.8356,80.9063 Q26.5856,80.6719 26.5856,80.2813 Q26.5856,79.9063 26.8356,79.6719 Q27.1013,79.4375 27.7263,79.4375 L35.3513,79.4375 L35.3513,82.0313 Q35.3513,82.6406 35.1169,82.9063 Q34.8981,83.1563 34.5075,83.1563 Q34.1325,83.1563 33.8981,82.9063 Q33.6638,82.6406 33.6638,82.0313 L33.6638,81.1406 L29.695,81.1406 L29.695,83.5938 L31.1794,83.5938 Q31.1794,82.9375 31.3044,82.75 Q31.57,82.3438 32.0388,82.3438 Q32.4138,82.3438 32.6481,82.6094 Q32.8825,82.8594 32.8825,83.4688 L32.8825,85.4375 Q32.8825,85.9844 32.7575,86.1719 Q32.4919,86.5625 32.0388,86.5625 Q31.57,86.5625 31.3044,86.1563 Q31.1794,85.9688 31.1794,85.2969 L29.695,85.2969 Z " fill="#000000"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="68.4824" x="46.7991" y="90.2285">SexoEnum</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="126.1172" y1="100.5" y2="100.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="108.1172" x="13" y="119.0332">MACHO, FEMEA</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="126.1172" y1="126.1094" y2="126.1094"/>
+        </g>
+        <!--class StatusReprodutivo-->
+        <g class="entity" data-entity="StatusReprodutivo" data-source-line="6" data-uid="ent0003" id="entity_StatusReprodutivo">
+            <rect fill="#F1F1F1" height="65.6094" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="147.1787" x="162.5" y="68.5"/>
+            <ellipse cx="177.5" cy="84.5" fill="#EB937F" rx="11" ry="11" style="stroke:#181818;stroke-width:1;"/>
+            <path d="M176.3594,85.2969 L176.3594,87.7969 L180.6875,87.7969 L180.6875,86.875 Q180.6875,86.2656 180.9219,86 Q181.1719,85.7344 181.5469,85.7344 Q181.9219,85.7344 182.1563,86 Q182.3906,86.2656 182.3906,86.875 L182.3906,89.5 L174.3906,89.5 Q173.7656,89.5 173.5,89.2656 Q173.25,89.0313 173.25,88.6406 Q173.25,88.2656 173.5156,88.0313 Q173.7813,87.7969 174.3906,87.7969 L174.6563,87.7969 L174.6563,81.1406 L174.3906,81.1406 Q173.7656,81.1406 173.5,80.9063 Q173.25,80.6719 173.25,80.2813 Q173.25,79.9063 173.5,79.6719 Q173.7656,79.4375 174.3906,79.4375 L182.0156,79.4375 L182.0156,82.0313 Q182.0156,82.6406 181.7813,82.9063 Q181.5625,83.1563 181.1719,83.1563 Q180.7969,83.1563 180.5625,82.9063 Q180.3281,82.6406 180.3281,82.0313 L180.3281,81.1406 L176.3594,81.1406 L176.3594,83.5938 L177.8438,83.5938 Q177.8438,82.9375 177.9688,82.75 Q178.2344,82.3438 178.7031,82.3438 Q179.0781,82.3438 179.3125,82.6094 Q179.5469,82.8594 179.5469,83.4688 L179.5469,85.4375 Q179.5469,85.9844 179.4219,86.1719 Q179.1563,86.5625 178.7031,86.5625 Q178.2344,86.5625 177.9688,86.1563 Q177.8438,85.9688 177.8438,85.2969 L176.3594,85.2969 Z " fill="#000000"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="115.1787" x="191.5" y="90.2285">StatusReprodutivo</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="163.5" x2="308.6787" y1="100.5" y2="100.5"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="127.5723" x="168.5" y="119.0332">ATIVO, CASTRADO</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="163.5" x2="308.6787" y1="126.1094" y2="126.1094"/>
+        </g>
+        <!--class Tutor-->
+        <g class="entity" data-entity="Tutor" data-source-line="10" data-uid="ent0004" id="entity_Tutor">
+            <rect fill="#F1F1F1" height="188.875" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="126.3789" x="345" y="7"/>
+            <ellipse cx="387.7664" cy="23" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;"/>
+            <path d="M390.532,18.875 Q390.6883,18.6563 390.8758,18.5469 Q391.0633,18.4375 391.282,18.4375 Q391.657,18.4375 391.8914,18.7031 Q392.1258,18.9531 392.1258,19.5625 L392.1258,21.0156 Q392.1258,21.625 391.8914,21.8906 Q391.657,22.1563 391.282,22.1563 Q390.9383,22.1563 390.7352,21.9531 Q390.532,21.7656 390.4227,21.25 Q390.3758,20.8906 390.1883,20.7031 Q389.8602,20.3281 389.2508,20.1094 Q388.6414,19.8906 388.0164,19.8906 Q387.2508,19.8906 386.6102,20.2188 Q385.9852,20.5469 385.4852,21.2969 Q385.0008,22.0469 385.0008,23.0781 L385.0008,24.1719 Q385.0008,25.4063 385.8914,26.2344 Q386.782,27.0469 388.3758,27.0469 Q389.3133,27.0469 389.9695,26.7969 Q390.3602,26.6406 390.782,26.2031 Q391.0477,25.9375 391.1883,25.8594 Q391.3445,25.7813 391.5477,25.7813 Q391.8758,25.7813 392.1258,26.0469 Q392.3914,26.2969 392.3914,26.6406 Q392.3914,26.9844 392.0477,27.3906 Q391.5477,27.9688 390.7508,28.2969 Q389.6727,28.75 388.3758,28.75 Q386.8602,28.75 385.657,28.125 Q384.6727,27.625 383.9852,26.5625 Q383.2977,25.4844 383.2977,24.2031 L383.2977,23.0469 Q383.2977,21.7188 383.907,20.5781 Q384.532,19.4219 385.6258,18.8125 Q386.7195,18.1875 387.9539,18.1875 Q388.6883,18.1875 389.3289,18.3594 Q389.9852,18.5156 390.532,18.875 Z " fill="#000000"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="32.6758" x="407.9367" y="28.7285">Tutor</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="346" x2="470.3789" y1="39" y2="39"/>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="50.3047"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.9307" x="365" y="57.5332">Long id</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="67.9141"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="75.4824" x="365" y="75.1426">String nome</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="85.5234"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="59.1377" x="365" y="92.752">String cpf</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="103.1328"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="73.917" x="365" y="110.3613">String email</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="120.7422"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="90.2822" x="365" y="127.9707">String telefone</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="138.3516"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="100.3789" x="365" y="145.5801">String password</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="155.9609"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="98.8408" x="365" y="163.1895">String endereco</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="353" y="173.5703"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="89.5029" x="365" y="180.7988">List&lt;Pet&gt; pets</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="346" x2="470.3789" y1="187.875" y2="187.875"/>
+        </g>
+        <!--class Pet-->
+        <g class="entity" data-entity="Pet" data-source-line="21" data-uid="ent0005" id="entity_Pet">
+            <rect fill="#F1F1F1" height="188.875" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="257.9092" x="107" y="256"/>
+            <ellipse cx="221.1978" cy="272" fill="#ADD1B2" rx="11" ry="11" style="stroke:#181818;stroke-width:1;"/>
+            <path d="M223.9634,267.875 Q224.1196,267.6563 224.3071,267.5469 Q224.4946,267.4375 224.7134,267.4375 Q225.0884,267.4375 225.3228,267.7031 Q225.5571,267.9531 225.5571,268.5625 L225.5571,270.0156 Q225.5571,270.625 225.3228,270.8906 Q225.0884,271.1563 224.7134,271.1563 Q224.3696,271.1563 224.1665,270.9531 Q223.9634,270.7656 223.854,270.25 Q223.8071,269.8906 223.6196,269.7031 Q223.2915,269.3281 222.6821,269.1094 Q222.0728,268.8906 221.4478,268.8906 Q220.6821,268.8906 220.0415,269.2188 Q219.4165,269.5469 218.9165,270.2969 Q218.4321,271.0469 218.4321,272.0781 L218.4321,273.1719 Q218.4321,274.4063 219.3228,275.2344 Q220.2134,276.0469 221.8071,276.0469 Q222.7446,276.0469 223.4009,275.7969 Q223.7915,275.6406 224.2134,275.2031 Q224.479,274.9375 224.6196,274.8594 Q224.7759,274.7813 224.979,274.7813 Q225.3071,274.7813 225.5571,275.0469 Q225.8228,275.2969 225.8228,275.6406 Q225.8228,275.9844 225.479,276.3906 Q224.979,276.9688 224.1821,277.2969 Q223.104,277.75 221.8071,277.75 Q220.2915,277.75 219.0884,277.125 Q218.104,276.625 217.4165,275.5625 Q216.729,274.4844 216.729,273.2031 L216.729,272.0469 Q216.729,270.7188 217.3384,269.5781 Q217.9634,268.4219 219.0571,267.8125 Q220.1509,267.1875 221.3853,267.1875 Q222.1196,267.1875 222.7603,267.3594 Q223.4165,267.5156 223.9634,267.875 Z " fill="#000000"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="21.0137" x="241.6978" y="277.7285">Pet</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="108" x2="363.9092" y1="288" y2="288"/>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="299.3047"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="45.9307" x="127" y="306.5332">Long id</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="316.9141"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="75.4824" x="127" y="324.1426">String nome</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="334.5234"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="88.7168" x="127" y="341.752">String especie</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="352.1328"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="67.6963" x="127" y="359.3613">String raca</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="369.7422"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="101.9443" x="127" y="376.9707">SexoEnum sexo</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="387.3516"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="231.9092" x="127" y="394.5801">StatusReprodutivo statusReprodutivo</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="404.9609"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="78.6133" x="127" y="412.1895">Double peso</text>
+            <rect fill="none" height="6" style="stroke:#C82930;stroke-width:1;" width="6" x="115" y="422.5703"/>
+            <text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="64.5791" x="127" y="429.7988">Tutor tutor</text>
+            <line style="stroke:#181818;stroke-width:0.5;" x1="108" x2="363.9092" y1="436.875" y2="436.875"/>
+        </g>
+        <!--reverse link SexoEnum to Pet-->
+        <g class="link" data-entity-1="SexoEnum" data-entity-2="Pet" data-source-line="32" data-uid="lnk6" id="link_SexoEnum_Pet">
+            <path codeLine="32" d="M99.086,149.3943 C120.076,180.0643 142.62,213.01 171.86,255.76" fill="none" id="SexoEnum-backto-Pet" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="none" points="88.92,134.54,94.1346,152.783,104.0375,146.0057,88.92,134.54" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7.23" x="85.3266" y="155.6703">1</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7.23" x="159.4827" y="245.087">1</text>
+        </g>
+        <!--reverse link StatusReprodutivo to Pet-->
+        <g class="link" data-entity-1="StatusReprodutivo" data-entity-2="Pet" data-source-line="33" data-uid="lnk7" id="link_StatusReprodutivo_Pet">
+            <path codeLine="33" d="M236,152.54 C236,183.21 236,213.01 236,255.76" fill="none" id="StatusReprodutivo-backto-Pet" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="none" points="236,134.54,230,152.54,242,152.54,236,134.54" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7.23" x="228.3594" y="155.6703">1</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7.23" x="228.7339" y="245.087">1</text>
+        </g>
+        <!--reverse link Tutor to Pet-->
+        <g class="link" data-entity-1="Tutor" data-entity-2="Pet" data-source-line="34" data-uid="lnk8" id="link_Tutor_Pet">
+            <path codeLine="34" d="M338.0731,202.918 C323.8831,223.298 315.65,235.12 301.37,255.62" fill="none" id="Tutor-backto-Pet" style="stroke:#181818;stroke-width:1;"/>
+            <polygon fill="#181818" points="344.93,193.07,338.2189,195.7084,338.0731,202.918,344.7842,200.2796,344.93,193.07" style="stroke:#181818;stroke-width:1;"/>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="7.23" x="329.8077" y="200.7793">1</text>
+            <text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="5.0591" x="301.1892" y="245.2566">*</text>
+        </g>
+        <!--SRC=[bP31QiCm38RlVWhJOraEkvU1QJCsMEbemkwUemv3OXbBtWRRtdrsatJ4FSs787ryjlu8N1na0vzOv-9Bo7JsQljmk97tzRvMuaS8E3kiET8HVC0kidt7ILRjuqkIjwffZsftoBxfDP5i8sEOf4e-eNkJjfkwXeDDlSC1biJuqnB0e6s_H0mzdD0LDtsQ-O6Xc02kWm06vnIMUFCCV2SzCFrbJUY_IO4y65l0e8sUoRnJIiN5AdT89PdC7SRN7b9AcicuJixVdFlo_Efs9JVVLNKkqd-8wo5NolXMxjQPhaVw2m00]-->
+    </g>
+</svg>
