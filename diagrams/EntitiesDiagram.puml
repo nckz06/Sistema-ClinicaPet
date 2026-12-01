@@ -1,0 +1,22 @@
+@startuml
+
+enum TipoAcesso{
+ ADMIN, PROFISSIONAL, RECEPCAO, COMUM
+}
+
+class Funcionario {
+
+    - Long id
+    - String nome
+    - String email
+    - String senhaHash
+    - String telefone
+    - String cargo
+    - TipoAcesso tipoAcesso
+    - String unidade
+    - String crmv
+
+}
+TipoAcesso "1" *-- "1" Funcionario
+@enduml
+
