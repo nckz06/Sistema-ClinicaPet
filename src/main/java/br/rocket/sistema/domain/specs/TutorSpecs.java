@@ -14,7 +14,7 @@ import org.springframework.data.jpa.domain.Specification;
  * do cliente. Filtros informados como {@code null} são ignorados na composição da consulta.</p>
  * 
  * @author nckz06_
- * @since 1.0
+ * @since 1.1
  * @see Tutor
  * @see br.rocket.sistema.domain.repositories.TutorRepository
  */
@@ -34,15 +34,15 @@ public class TutorSpecs {
             }
             
             if (cpf != null && !cpf.isEmpty()) {
-                predicates.add(criteriaBuilder.like(
-                        criteriaBuilder.lower(root.get("cpf")), 
-                        "%" + cpf + "%"));
+                predicates.add(criteriaBuilder.equal(
+                        root.get("cpf"), 
+                        cpf));
             }
             
             if (email != null && !email.isEmpty()) {
                 predicates.add(criteriaBuilder.like(
                         criteriaBuilder.lower(root.get("email")), 
-                        "%" + email.toLowerCase() + "%"));
+                        email.toLowerCase() + "%"));
             }
             
             if (telefone != null && !telefone.isEmpty()) {

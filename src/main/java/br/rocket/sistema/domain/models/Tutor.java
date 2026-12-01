@@ -1,25 +1,31 @@
 package br.rocket.sistema.domain.models;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
+import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 import org.hibernate.validator.constraints.br.CPF;
 
 /**
- * Representa um cadastro de um cliente/tutor no sistema de agendamento
+ * Representa um cadastro de um cliente/tutor no sistema geral da clínica
  * 
  * <p>Armazena os principais dados do cliente, como nome completo, CPF, e-mail, 
- * telefone e endereço para vínculo com a unidade do local.</p>
+ * telefone e endereço para vínculo com a unidade do local. Além de puxar os pets
+ * que estão associados a ele</p>
  * 
  * @author nckz06_
- * @since 1.0
+ * @since 1.1
  */
 
 @Entity
@@ -56,12 +62,15 @@ public class Tutor {
     
     @NotBlank
     private String endereco;
+    
+    @OneToMany(mappedBy = "tutor", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonManagedReference
+    private List<Pet> pets = new ArrayList<>();
 
     public Tutor() {
     }
     
     public Tutor(Long id, String nome, String cpf, String email, String telefone, String password, String endereco) {
-        this.id = id;
         this.nome = nome;
         this.cpf = cpf;
         this.email = email;
@@ -125,6 +134,14 @@ public class Tutor {
 
     public void setEndereco(String endereco) {
         this.endereco = endereco;
+    }
+
+    public List<Pet> getPets() {
+        return pets;
+    }
+
+    public void setPets(List<Pet> pets) {
+        this.pets = pets;
     }
 
     @Override

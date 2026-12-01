@@ -23,18 +23,19 @@ import org.springframework.web.bind.annotation.RestController;
 /**
  * Controlador REST responsável por expor os endpoints de gerenciamento de clientes.
  *
- * <p>Disponibiliza operações HTTP sob a rota base {@code /api/tutor} para criação,
+ * <p>Disponibiliza operações HTTP sob a rota base {@code /api/tutores} para criação,
  * consulta e exclusão de clientes no formato JSON. Requer usuário autenticado.</p>
  * 
  * @author nckz06_
- * @since 1.0
+ * @since 1.1
  * @see Tutor
+ * @see TutorRepository
  * @see TutorService
  */
 
 @CrossOrigin
 @RestController
-@RequestMapping("/api/tutor")
+@RequestMapping("/api/tutores")
 public class TutorController {
     
     public record FiltroTutor (

@@ -12,7 +12,7 @@ import org.springframework.stereotype.Repository;
  * {@link Tutor}.
  * 
  * <p>Além das operações básicas herdadas de {@link JpaRepository}, disponibiliza
- * consultas customizadas por status e período de criação.</p> 
+ * consultas customizadas de acordo com as características da entidade.</p> 
  * <p>E, como forma de complemento, foram herdados operações do {@link JpaSpecificationExecutor} 
  * para tornar as consultas customizadas mais práticas diminuindo a quantidade 
  * de endpoints usados pela entidade.</p>

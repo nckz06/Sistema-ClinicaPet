@@ -1,5 +1,13 @@
 @startuml
 
+enum SexoEnum {
+    MACHO, FEMEA
+}
+
+enum StatusReprodutivo {
+    ATIVO, CASTRADO
+}
+
 class Tutor {
     - Long id
     - String nome
@@ -8,7 +16,23 @@ class Tutor {
     - String telefone
     - String password
     - String endereco
+    - List<Pet> pets
 }
+
+class Pet {
+    - Long id
+    - String nome
+    - String especie
+    - String raca
+    - SexoEnum sexo
+    - StatusReprodutivo statusReprodutivo
+    - Double peso
+    - Tutor tutor
+}
+
+SexoEnum "1" <|-- "1" Pet
+StatusReprodutivo "1" <|-- "1" Pet
+Tutor "1" *-- "many" Pet
 
 @enduml
  
