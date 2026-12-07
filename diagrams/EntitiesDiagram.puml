@@ -1,4 +1,7 @@
 @startuml
+enum TipoAcesso{
+    ADMIN, PROFISSIONAL, RECEPCAO, COMUM
+}
 
 enum SexoEnum {
     MACHO, FEMEA
@@ -30,9 +33,23 @@ class Pet {
     - Tutor tutor
 }
 
+class Funcionario {
+
+    - Long id
+    - String nome
+    - String email
+    - String senhaHash
+    - String telefone
+    - String cargo
+    - TipoAcesso tipoAcesso
+    - String unidade
+    - String crmv
+
+}
+
 SexoEnum "1" <|-- "1" Pet
 StatusReprodutivo "1" <|-- "1" Pet
 Tutor "1" *-- "many" Pet
+TipoAcesso "1" *-- "1" Funcionario
 
 @enduml
- 
