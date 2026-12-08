@@ -1,14 +1,12 @@
 package br.rocket.sistema.api.controllers;
 
-import br.rocket.sistema.domain.models.Tutor;
-import br.rocket.sistema.domain.repositories.TutorRepository;
-import br.rocket.sistema.domain.services.TutorService;
-import jakarta.validation.Valid;
 import java.util.List;
 import java.util.Optional;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.core.Authentication;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -19,6 +17,12 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
+
+import br.rocket.sistema.domain.models.TipoAcesso;
+import br.rocket.sistema.domain.models.Tutor;
+import br.rocket.sistema.domain.repositories.TutorRepository;
+import br.rocket.sistema.domain.services.TutorService;
+import jakarta.validation.Valid;
 
 /**
  * Controlador REST responsável por expor os endpoints de gerenciamento de clientes.
@@ -83,9 +87,16 @@ public class TutorController {
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public Tutor adicionarTutor(@Valid @RequestBody Tutor tutor) {
+        tutor.setAcesso(TipoAcesso.ROLE_USER);
+        return service.adicionarTutor(tutor);
         
-        return repository.save(tutor);
-        
+    }
+    
+    @PostMapping("/cadastro")
+    @ResponseStatus(HttpStatus.CREATED)
+    public Tutor cadastrarTutor(@Valid @RequestBody Tutor tutor) {
+        tutor.setAcesso(TipoAcesso.ROLE_USER);
+        return service.adicionarTutor(tutor);
     }
     
     @PutMapping("/id/{id}")
@@ -114,6 +125,12 @@ public class TutorController {
         repository.deleteById(id);
         return ResponseEntity.noContent().build();
         
+    }
+    
+    @GetMapping("/me")
+    public ResponseEntity<Tutor> listarTutorAutenticado(Authentication authentication) {
+        Optional<Tutor> tutor = repository.findByEmail(authentication.getName());
+        return tutor.map(ResponseEntity::ok).orElseGet(() -> ResponseEntity.notFound().build());
     }
     
 }

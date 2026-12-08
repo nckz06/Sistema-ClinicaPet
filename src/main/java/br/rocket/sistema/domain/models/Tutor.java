@@ -4,6 +4,8 @@ import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -63,14 +65,22 @@ public class Tutor {
     @NotBlank
     private String endereco;
     
-    @OneToMany(mappedBy = "tutor", cascade = CascadeType.ALL, orphanRemoval = true)
-    @JsonManagedReference
-    private List<Pet> pets = new ArrayList<>();
+    @Enumerated(EnumType.STRING)
+    private TipoAcesso acesso = TipoAcesso.ROLE_USER;
 
     public Tutor() {
     }
     
+    public Tutor(String nome, String cpf, String email, String telefone, String endereco) {
+        this.nome = nome;
+        this.cpf = cpf;
+        this.email = email;
+        this.telefone = telefone;
+        this.endereco = endereco;
+    }
+
     public Tutor(Long id, String nome, String cpf, String email, String telefone, String password, String endereco) {
+        this.id = id;
         this.nome = nome;
         this.cpf = cpf;
         this.email = email;
@@ -78,8 +88,7 @@ public class Tutor {
         this.password = password;
         this.endereco = endereco;
     }
-
-
+    
     public Long getId() {
         return id;
     }
@@ -136,12 +145,12 @@ public class Tutor {
         this.endereco = endereco;
     }
 
-    public List<Pet> getPets() {
-        return pets;
+    public TipoAcesso getAcesso() {
+        return acesso;
     }
 
-    public void setPets(List<Pet> pets) {
-        this.pets = pets;
+    public void setAcesso(TipoAcesso acesso) {
+        this.acesso = acesso;
     }
 
     @Override

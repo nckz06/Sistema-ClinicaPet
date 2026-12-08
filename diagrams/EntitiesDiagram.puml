@@ -34,7 +34,6 @@ class Pet {
 }
 
 class Funcionario {
-
     - Long id
     - String nome
     - String email
@@ -44,7 +43,6 @@ class Funcionario {
     - TipoAcesso tipoAcesso
     - String unidade
     - String crmv
-
 }
 
 SexoEnum "1" <|-- "1" Pet

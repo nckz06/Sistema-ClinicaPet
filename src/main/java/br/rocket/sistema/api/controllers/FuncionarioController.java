@@ -1,11 +1,8 @@
 package br.rocket.sistema.api.controllers;
 
-import br.rocket.sistema.domain.models.Funcionario;
-import br.rocket.sistema.domain.repositories.FuncionarioRepository;
-import br.rocket.sistema.domain.services.FuncionarioService;
-import jakarta.validation.Valid;
 import java.util.List;
 import java.util.Optional;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -19,6 +16,11 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
+
+import br.rocket.sistema.domain.models.Funcionario;
+import br.rocket.sistema.domain.repositories.FuncionarioRepository;
+import br.rocket.sistema.domain.services.FuncionarioService;
+import jakarta.validation.Valid;
 
 /**
  * Controlador REST responsável por disponibilizar os endpoints de gerenciamento
@@ -41,7 +43,7 @@ import org.springframework.web.bind.annotation.RestController;
  */
 @CrossOrigin
 @RestController
-@RequestMapping("/api/funcionario")
+@RequestMapping("/api/funcionarios")
 public class FuncionarioController {
 
     @Autowired
@@ -50,7 +52,7 @@ public class FuncionarioController {
     @Autowired
     private FuncionarioService service;
 
-    public record Filtro(
+    public record FiltroFuncionario(
             String nome,
             String email,
             String cpf,
@@ -65,10 +67,10 @@ public class FuncionarioController {
 
     @GetMapping
     public ResponseEntity<List<Funcionario>> listarTodos(
-            @RequestBody(required = false) Filtro filtro) {
+            @RequestBody(required = false) FiltroFuncionario filtro) {
 
         if (filtro == null) {
-            filtro = new Filtro(null, null, null, null, null, null, null, null);
+            filtro = new FiltroFuncionario(null, null, null, null, null, null, null, null);
         }
 
         List<Funcionario> result = service.buscarFuncionario(filtro);
@@ -92,7 +94,7 @@ public class FuncionarioController {
     @ResponseStatus(HttpStatus.CREATED)
     public Funcionario cadastrar(@RequestBody @Valid Funcionario funcionario) {
 
-        return repository.save(funcionario);
+        return service.adicionarFuncionario(funcionario);
     }
 
     @PutMapping("/id/{id}")
@@ -106,7 +108,7 @@ public class FuncionarioController {
         return ResponseEntity.notFound().build();
     }
 
-    @DeleteMapping("id/{id}")
+    @DeleteMapping("/id/{id}")
     public ResponseEntity<Funcionario> apagar(@PathVariable Long id) {
 
         if (repository.existsById(id)) {

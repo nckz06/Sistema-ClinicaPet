@@ -46,7 +46,7 @@ public class Funcionario {
 
     @NotBlank
     @Size(max = 12)
-    private String senhaHash;
+    private String password;
 
     @NotBlank
     @Size(max = 11)
@@ -70,12 +70,16 @@ public class Funcionario {
     public Funcionario() {
     }
 
-    public Funcionario(Long id, String nome, String email, String cpf, String senhaHash, String telefone, String cargo, TipoAcesso tipoAcesso, String unidade, String crmv) {
+    public Funcionario(
+            Long id, String nome, String email, String cpf, String password, 
+            String telefone, String cargo, TipoAcesso tipoAcesso,
+            String unidade, String crmv
+    ) {
         this.id = id;
         this.nome = nome;
         this.email = email;
         this.cpf = cpf;
-        this.senhaHash = senhaHash;
+        this.password = password;
         this.telefone = telefone;
         this.cargo = cargo;
         this.tipoAcesso = tipoAcesso;
@@ -115,12 +119,12 @@ public class Funcionario {
         this.cpf = cpf;
     }
 
-    public String getSenhaHash() {
-        return senhaHash;
+    public String getPassword() {
+        return password;
     }
 
-    public void setSenhaHash(String senhaHash) {
-        this.senhaHash = senhaHash;
+    public void setPassword(String password) {
+        this.password = password;
     }
 
     public String getTelefone() {
@@ -139,8 +143,8 @@ public class Funcionario {
         this.cargo = cargo;
     }
 
-    public TipoAcesso getTipoAcesso() {
-        return tipoAcesso;
+    public String getTipoAcesso() {
+        return tipoAcesso.getDescricao();
     }
 
     public void setTipoAcesso(TipoAcesso tipoAcesso) {

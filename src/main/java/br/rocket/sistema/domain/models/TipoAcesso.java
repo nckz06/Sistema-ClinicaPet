@@ -18,7 +18,10 @@ package br.rocket.sistema.domain.models;
 
 public enum TipoAcesso {
     
-    ADMIN("Administrador"), PROFISSIONAL, RECEPCAO;
+    ROLE_ADMIN("Administrador"), 
+    ROLE_PROFISSIONAL("Especialista"), 
+    ROLE_RECEPCAO("Funcionario"),
+    ROLE_USER("Usuário");
     
     private final String descricao;
     

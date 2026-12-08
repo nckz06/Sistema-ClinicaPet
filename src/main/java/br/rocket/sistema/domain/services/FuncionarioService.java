@@ -1,16 +1,16 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package br.rocket.sistema.domain.services;
 
-import br.rocket.sistema.api.controllers.FuncionarioController.Filtro;
+import br.rocket.sistema.api.controllers.FuncionarioController;
+import br.rocket.sistema.api.controllers.FuncionarioController.FiltroFuncionario;
 import br.rocket.sistema.domain.models.Funcionario;
 import br.rocket.sistema.domain.repositories.FuncionarioRepository;
 import br.rocket.sistema.domain.specs.FuncionarioSpecs;
+import br.rocket.sistema.security.entities.User;
+import br.rocket.sistema.security.repositories.UserRepository;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.jpa.domain.Specification;
+import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
 /**
@@ -31,8 +31,27 @@ import org.springframework.stereotype.Service;
 public class FuncionarioService {
 
     @Autowired
-    private FuncionarioRepository funcionarioRepository;
-
+    private FuncionarioRepository repository;
+    
+    @Autowired
+    private UserRepository userRepository;
+    
+    @Autowired
+    private PasswordEncoder passwordEncoder;
+    
+    public Funcionario adicionarFuncionario(Funcionario funcionario) {
+        
+        User usuario = new User(
+                funcionario.getEmail(), 
+                passwordEncoder.encode(funcionario.getPassword()),
+                funcionario.getTipoAcesso().toString());
+        
+        userRepository.save(usuario);
+        
+        return repository.save(funcionario);
+        
+    }
+    
     /**
      * Método buscarFuncionario Busca funcionários de acordo com os critérios
      * informados.
@@ -44,7 +63,7 @@ public class FuncionarioService {
      * @param busca objeto contendo os critérios de pesquisa
      * @return lista de funcionários que atendem aos critérios informados
      */
-    public List<Funcionario> buscarFuncionario(Filtro busca) {
+    public List<Funcionario> buscarFuncionario(FiltroFuncionario busca) {
         String nome = busca.nome();
         String email = busca.email();
         String cpf = busca.cpf();
@@ -55,7 +74,7 @@ public class FuncionarioService {
         String crmv = busca.crmv();
 
         Specification<Funcionario> spec = FuncionarioSpecs.comFiltros(nome, email, cpf, telefone, cargo, tipoAcesso, unidade, crmv);
-        return funcionarioRepository.findAll(spec);
+        return repository.findAll(spec);
 
     }
 }

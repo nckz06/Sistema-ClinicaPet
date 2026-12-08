@@ -53,7 +53,6 @@ public class Pet {
     private double peso;
     
     @ManyToOne
-    @JsonBackReference
     @JoinColumn(name = "tutor_id")
     private Tutor tutor;
 
